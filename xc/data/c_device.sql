@@ -1,0 +1,2 @@
+INSERT INTO xc.c_device (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (0, NULL, 748, 'unknown', '0', '');
+INSERT INTO xc.c_device (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (1001000, 0, 749, '1001000', '1001000', '');

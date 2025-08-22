@@ -1,0 +1,12 @@
+INSERT INTO xm.a_lang_txt (id_object, id_lang, f_short, f_name, f_note) VALUES (0, 1, '', 'Unknown', '');
+INSERT INTO xm.a_lang_txt (id_object, id_lang, f_short, f_name, f_note) VALUES (0, 2, '', 'Не определено', '');
+INSERT INTO xm.a_lang_txt (id_object, id_lang, f_short, f_name, f_note) VALUES (0, 3, '', 'Kesgitlenmedik', '');
+INSERT INTO xm.a_lang_txt (id_object, id_lang, f_short, f_name, f_note) VALUES (1, 1, '', 'English', '');
+INSERT INTO xm.a_lang_txt (id_object, id_lang, f_short, f_name, f_note) VALUES (1, 2, '', 'Английский', '');
+INSERT INTO xm.a_lang_txt (id_object, id_lang, f_short, f_name, f_note) VALUES (1, 3, '', 'Inlis dili', '');
+INSERT INTO xm.a_lang_txt (id_object, id_lang, f_short, f_name, f_note) VALUES (2, 1, '', 'Russian', '');
+INSERT INTO xm.a_lang_txt (id_object, id_lang, f_short, f_name, f_note) VALUES (2, 2, '', 'Русский', '');
+INSERT INTO xm.a_lang_txt (id_object, id_lang, f_short, f_name, f_note) VALUES (2, 3, '', 'Rus dili', '');
+INSERT INTO xm.a_lang_txt (id_object, id_lang, f_short, f_name, f_note) VALUES (3, 1, '', 'Turkmen', '');
+INSERT INTO xm.a_lang_txt (id_object, id_lang, f_short, f_name, f_note) VALUES (3, 2, '', 'Туркменский', '');
+INSERT INTO xm.a_lang_txt (id_object, id_lang, f_short, f_name, f_note) VALUES (3, 3, '', 'Turkmen dili', '');

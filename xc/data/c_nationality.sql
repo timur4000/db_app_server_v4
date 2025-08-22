@@ -1,0 +1,13 @@
+INSERT INTO xc.c_nationality (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (0, NULL, 1483, 'unknown', '0', '');
+INSERT INTO xc.c_nationality (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (2001, NULL, 1489, '2001', '100', '');
+INSERT INTO xc.c_nationality (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (2012, NULL, 1495, '2012', '901', '');
+INSERT INTO xc.c_nationality (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (2006, NULL, 1494, '2006', '902', '');
+INSERT INTO xc.c_nationality (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (2005, NULL, 1493, '2005', '903', '');
+INSERT INTO xc.c_nationality (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (2004, NULL, 1492, '2004', '904', '');
+INSERT INTO xc.c_nationality (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (2003, NULL, 1491, '2003', '905', '');
+INSERT INTO xc.c_nationality (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (2002, NULL, 1490, '2002', '906', '');
+INSERT INTO xc.c_nationality (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (1005, NULL, 1488, '1005', '907', '');
+INSERT INTO xc.c_nationality (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (1004, NULL, 1487, '1004', '908', '');
+INSERT INTO xc.c_nationality (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (1001, 0, 1484, '1001', '101', '');
+INSERT INTO xc.c_nationality (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (1002, NULL, 1485, '1002', '102', '');
+INSERT INTO xc.c_nationality (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (1003, NULL, 1486, '1003', '103', '');

@@ -1,0 +1,9 @@
+INSERT INTO xc.c_type_consumption (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (0, NULL, 706, 'unknown', '0', '');
+INSERT INTO xc.c_type_consumption (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (1005000, 0, 712, '1005000', 'F6000', '');
+INSERT INTO xc.c_type_consumption (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (1004000, 0, 711, '1004000', 'C5000', '');
+INSERT INTO xc.c_type_consumption (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (1003000, 0, 710, '1003000', 'E4000', '');
+INSERT INTO xc.c_type_consumption (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (3000000, 0, 714, '3000000', 'B4000', '');
+INSERT INTO xc.c_type_consumption (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (1002000, 0, 709, '1002000', 'E3000', '');
+INSERT INTO xc.c_type_consumption (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (2000000, 0, 713, '2000000', 'A3000', '');
+INSERT INTO xc.c_type_consumption (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (1001000, 0, 708, '1001000', 'A2000', '');
+INSERT INTO xc.c_type_consumption (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (1000000, 0, 707, '1000000', 'A1000', '');

@@ -1,0 +1,3 @@
+INSERT INTO wms.mv_type (id_object, f_code, f_rank, f_short, f_name, f_note) VALUES (1, 'arrival', '01', 'arrival', 'Arrival', '');
+INSERT INTO wms.mv_type (id_object, f_code, f_rank, f_short, f_name, f_note) VALUES (2, 'transfer', '02', 'transfer', 'Transfer', '');
+INSERT INTO wms.mv_type (id_object, f_code, f_rank, f_short, f_name, f_note) VALUES (3, 'consumption', '03', 'consumption', 'Consumption', '');

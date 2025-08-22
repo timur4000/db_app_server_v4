@@ -1,0 +1,12 @@
+INSERT INTO xc.c_kit (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (0, NULL, 798, 'unknown', '0', '');
+INSERT INTO xc.c_kit (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (1000, 0, 799, '1000', 'a10', '');
+INSERT INTO xc.c_kit (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (1100, 1000, 800, '1100', 'a1000', '');
+INSERT INTO xc.c_kit (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (1200, 1000, 801, '1200', 'a2000', '');
+INSERT INTO xc.c_kit (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (2000, 0, 802, '2000', 'b20', '');
+INSERT INTO xc.c_kit (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (2100, 2000, 803, '2100', 'b1000', '');
+INSERT INTO xc.c_kit (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (2200, 2000, 804, '2200', 'b2000', '');
+INSERT INTO xc.c_kit (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (2210, 2200, 805, '2210', 'b1000', '');
+INSERT INTO xc.c_kit (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (3000, 0, 806, '3000', 'c30', '');
+INSERT INTO xc.c_kit (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (3100, 3000, 807, '3100', 'c1000', '');
+INSERT INTO xc.c_kit (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (3200, 3000, 808, '3200', 'c2000', '');
+INSERT INTO xc.c_kit (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (3300, 3000, 809, '3300', 'c3000', '');

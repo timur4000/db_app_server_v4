@@ -1,0 +1,9 @@
+INSERT INTO xc.c_ownership (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (0, NULL, 1496, 'unknown', '0', '');
+INSERT INTO xc.c_ownership (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (1000, 0, 1497, '1000', '1', '');
+INSERT INTO xc.c_ownership (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (1500, 0, 1498, '1500', '2', '');
+INSERT INTO xc.c_ownership (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (1600, 0, 1499, '1600', '3', '');
+INSERT INTO xc.c_ownership (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (1610, 0, 1500, '1610', '6', '');
+INSERT INTO xc.c_ownership (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (1800, 0, 1501, '1800', '4', '');
+INSERT INTO xc.c_ownership (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (1900, 0, 1502, '1900', '5', '');
+INSERT INTO xc.c_ownership (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (2000, 0, 1503, '2000', '7', '');
+INSERT INTO xc.c_ownership (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (3000, 0, 1504, '3000', '8', '');

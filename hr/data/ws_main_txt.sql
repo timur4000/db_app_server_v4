@@ -1,0 +1,18 @@
+INSERT INTO hr.ws_main_txt (id_work_shift, id_lang, f_name, f_note) VALUES (0, 1, 'Default workshift (eng)', '');
+INSERT INTO hr.ws_main_txt (id_work_shift, id_lang, f_name, f_note) VALUES (0, 3, 'Default workshift (tuk)', '');
+INSERT INTO hr.ws_main_txt (id_work_shift, id_lang, f_name, f_note) VALUES (0, 0, 'Default workshift (unknown)', '');
+INSERT INTO hr.ws_main_txt (id_work_shift, id_lang, f_name, f_note) VALUES (4, 2, 'Инструктор по рукопашному бою', 'Примечание 123');
+INSERT INTO hr.ws_main_txt (id_work_shift, id_lang, f_name, f_note) VALUES (3, 2, 'Утренняя смена садовника', 'Примечание. Садовник');
+INSERT INTO hr.ws_main_txt (id_work_shift, id_lang, f_name, f_note) VALUES (2, 2, 'Дневная смена садовника', 'Примечание. Садовник');
+INSERT INTO hr.ws_main_txt (id_work_shift, id_lang, f_name, f_note) VALUES (5, 2, 'Учитель проводящий индивидуальные занятия. Смена дневная.', '');
+INSERT INTO hr.ws_main_txt (id_work_shift, id_lang, f_name, f_note) VALUES (9, 2, 'Охрана. Смена 3.', '');
+INSERT INTO hr.ws_main_txt (id_work_shift, id_lang, f_name, f_note) VALUES (10, 2, 'Охрана. Смена 4.', '');
+INSERT INTO hr.ws_main_txt (id_work_shift, id_lang, f_name, f_note) VALUES (6, 2, 'Учитель проводящий индивидуальные занятия. Смена вечерняя.', 'Vasya 789');
+INSERT INTO hr.ws_main_txt (id_work_shift, id_lang, f_name, f_note) VALUES (1, 2, 'Оператор склада', 'test note vasya');
+INSERT INTO hr.ws_main_txt (id_work_shift, id_lang, f_name, f_note) VALUES (8, 2, 'Охрана. Смена 2.', 'petya 678');
+INSERT INTO hr.ws_main_txt (id_work_shift, id_lang, f_name, f_note) VALUES (7, 2, 'Охрана. Смена 1.', 'test 023492 privet');
+INSERT INTO hr.ws_main_txt (id_work_shift, id_lang, f_name, f_note) VALUES (0, 2, 'Default workshift (rus)', '');
+INSERT INTO hr.ws_main_txt (id_work_shift, id_lang, f_name, f_note) VALUES (12, 2, 'Сторож автостоянки', '3453tewrt3');
+INSERT INTO hr.ws_main_txt (id_work_shift, id_lang, f_name, f_note) VALUES (14, 2, 'Тестовая смена номер 1', 'Примечание 1');
+INSERT INTO hr.ws_main_txt (id_work_shift, id_lang, f_name, f_note) VALUES (15, 2, 'Тестовая смена номер 2', 'Примечание 2');
+INSERT INTO hr.ws_main_txt (id_work_shift, id_lang, f_name, f_note) VALUES (13, 2, 'Кассир', '');

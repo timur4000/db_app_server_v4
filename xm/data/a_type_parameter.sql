@@ -1,0 +1,3 @@
+INSERT INTO xm.a_type_parameter (id_type_parameter, n_type_parameter, code_parameter, note_parameter) VALUES (1, 'number', 'INTEGER', '');
+INSERT INTO xm.a_type_parameter (id_type_parameter, n_type_parameter, code_parameter, note_parameter) VALUES (2, 'string', 'TEXT', '');
+INSERT INTO xm.a_type_parameter (id_type_parameter, n_type_parameter, code_parameter, note_parameter) VALUES (3, 'boolean', 'BOOLEAN', '');

@@ -1,0 +1,18 @@
+INSERT INTO wms.w_contract_txt (id_contract, id_lang, f_name, f_note) VALUES (0, 1, 'Default contract', '');
+INSERT INTO wms.w_contract_txt (id_contract, id_lang, f_name, f_note) VALUES (0, 2, 'Контракт по умолчанию (неопределённое значение)', '');
+INSERT INTO wms.w_contract_txt (id_contract, id_lang, f_name, f_note) VALUES (0, 3, 'Kesgitlenmedik sertnama', '');
+INSERT INTO wms.w_contract_txt (id_contract, id_lang, f_name, f_note) VALUES (1, 2, 'Поставка холодильных установок и компрессоров для проведения турнира по шахматам 213', 'Очень хороший контракт 123');
+INSERT INTO wms.w_contract_txt (id_contract, id_lang, f_name, f_note) VALUES (2, 2, 'Радиоэлектронное оборудование для воздушных шаров переносящих гидрометеорологическое оборудование', 'Примечание');
+INSERT INTO wms.w_contract_txt (id_contract, id_lang, f_name, f_note) VALUES (6, 2, 'Поставка цветных принтеров в офис', 'очень хорошие принтеры');
+INSERT INTO wms.w_contract_txt (id_contract, id_lang, f_name, f_note) VALUES (4, 2, 'Поставка вычислительной техники в офис', 'Спроектируем с нуля планировщик Go начнём с самой простой и понятной наивной реализации, а затем шаг за шагом будем разбираться, какие изъяны в ней есть, и придумывать как их решать, постепенно усложняя общую модель.');
+INSERT INTO wms.w_contract_txt (id_contract, id_lang, f_name, f_note) VALUES (5, 2, 'Контракт на получение спецодежды для работников связи', 'Один из лучших способов понять сложную систему или концепцию — пройти путь её поэтапного проектирования.');
+INSERT INTO wms.w_contract_txt (id_contract, id_lang, f_name, f_note) VALUES (7, 2, 'Поставка копировальной техники для крупных корпораций', 'Хороший товар');
+INSERT INTO wms.w_contract_txt (id_contract, id_lang, f_name, f_note) VALUES (6, 1, 'eng 6', 'note eng 6');
+INSERT INTO wms.w_contract_txt (id_contract, id_lang, f_name, f_note) VALUES (6, 3, 'tuk 6', 'note tuk 6');
+INSERT INTO wms.w_contract_txt (id_contract, id_lang, f_name, f_note) VALUES (5, 1, 'eng 5', 'hello 5');
+INSERT INTO wms.w_contract_txt (id_contract, id_lang, f_name, f_note) VALUES (5, 3, 'tuk 5', 'salam 5');
+INSERT INTO wms.w_contract_txt (id_contract, id_lang, f_name, f_note) VALUES (8, 2, 'Контракт на поставку металлических запасных частей к станкам', '');
+INSERT INTO wms.w_contract_txt (id_contract, id_lang, f_name, f_note) VALUES (9, 2, 'Контракт на поставку нефтедобывающего оборудования', '');
+INSERT INTO wms.w_contract_txt (id_contract, id_lang, f_name, f_note) VALUES (11, 2, 'Контракт на поставку инструментов для ремонтных работ и отделки зданий, помещений', '');
+INSERT INTO wms.w_contract_txt (id_contract, id_lang, f_name, f_note) VALUES (10, 2, 'Контракт на поставку изделий из хлопка и льна, а также специальной одежды для монтажников-высотников', 'тест');
+INSERT INTO wms.w_contract_txt (id_contract, id_lang, f_name, f_note) VALUES (12, 2, 'Контракт на поставку машинного масла и дизельного топлива', '');

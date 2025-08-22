@@ -1,0 +1,17 @@
+INSERT INTO xc.c_area (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (0, NULL, 32, 'unknown', '0', '');
+INSERT INTO xc.c_area (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (1, 0, 33, 'organization', '0', '');
+INSERT INTO xc.c_area (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (1000, 1, 34, '1000', '10', '');
+INSERT INTO xc.c_area (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (2000, 1, 35, '2000', '20', '');
+INSERT INTO xc.c_area (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (5000, 1, 38, '5000', '50', '');
+INSERT INTO xc.c_area (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (9002, 0, 1729, '9002', '80', '');
+INSERT INTO xc.c_area (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (7000, 1, 40, '7000', '70', '');
+INSERT INTO xc.c_area (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (4000, 1, 37, '4000', '40', '');
+INSERT INTO xc.c_area (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (3000, 1, 36, '3000', '30', '');
+INSERT INTO xc.c_area (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (6000, 1, 39, '6000', '60', '');
+INSERT INTO xc.c_area (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (9007, 9002, 1734, '9007', '81', '');
+INSERT INTO xc.c_area (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (9009, 9008, 1750, '9009', '83', '');
+INSERT INTO xc.c_area (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (9010, 9009, 1751, '9010', '84', '');
+INSERT INTO xc.c_area (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (9008, 9007, 1735, '9008', '82', '');
+INSERT INTO xc.c_area (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (9011, 9008, 1854, 'ееееее', '2342', '');
+INSERT INTO xc.c_area (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (10100, 9009, 30200, 'код10100', 'сорт123', '');
+INSERT INTO xc.c_area (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (10101, 9009, 30201, '10101', '10101', '');

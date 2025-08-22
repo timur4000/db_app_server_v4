@@ -1,0 +1,2 @@
+INSERT INTO wms.t_kit_txt (id_kit, id_lang, f_name, f_note) VALUES (1, 2, 'Привет ! щолазщ23 зщ23л зщлй43щл3й4щ 5щх3 534 2', '');
+INSERT INTO wms.t_kit_txt (id_kit, id_lang, f_name, f_note) VALUES (2, 2, 'wer 234234 1 test vasya 23op4 kopewqtjoipj32io4321', 'notwqe rij -9823j 4iowpjer 23i1 4-2140213');

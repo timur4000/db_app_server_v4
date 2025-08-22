@@ -1,0 +1,2 @@
+INSERT INTO wms.t_kit (id_kit, id_reg, id_type_kit, id_location, id_unit, id_person1, id_person2, f_code) OVERRIDING SYSTEM VALUE VALUES (1, 30279, 0, 0, 0, 0, 0, '1');
+INSERT INTO wms.t_kit (id_kit, id_reg, id_type_kit, id_location, id_unit, id_person1, id_person2, f_code) OVERRIDING SYSTEM VALUE VALUES (2, 30280, 3100, 4100, 2110, 0, 0, 'vWJ-23458913693');

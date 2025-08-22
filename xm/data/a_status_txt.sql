@@ -1,0 +1,12 @@
+INSERT INTO xm.a_status_txt (id_object, id_lang, f_short, f_name, f_note) VALUES (0, 1, '', 'Unknown', '');
+INSERT INTO xm.a_status_txt (id_object, id_lang, f_short, f_name, f_note) VALUES (0, 2, '', 'Не определено', '');
+INSERT INTO xm.a_status_txt (id_object, id_lang, f_short, f_name, f_note) VALUES (0, 3, '', 'Kesgitlenmedik', '');
+INSERT INTO xm.a_status_txt (id_object, id_lang, f_short, f_name, f_note) VALUES (1, 1, '', 'Active', '');
+INSERT INTO xm.a_status_txt (id_object, id_lang, f_short, f_name, f_note) VALUES (1, 2, '', 'Активный', '');
+INSERT INTO xm.a_status_txt (id_object, id_lang, f_short, f_name, f_note) VALUES (1, 3, '', 'Aktiw', '');
+INSERT INTO xm.a_status_txt (id_object, id_lang, f_short, f_name, f_note) VALUES (2, 1, '', 'Locked', '');
+INSERT INTO xm.a_status_txt (id_object, id_lang, f_short, f_name, f_note) VALUES (2, 2, '', 'Блокирован', '');
+INSERT INTO xm.a_status_txt (id_object, id_lang, f_short, f_name, f_note) VALUES (2, 3, '', 'Blokirlenen', '');
+INSERT INTO xm.a_status_txt (id_object, id_lang, f_short, f_name, f_note) VALUES (3, 1, '', 'Deleted', '');
+INSERT INTO xm.a_status_txt (id_object, id_lang, f_short, f_name, f_note) VALUES (3, 2, '', 'Удалён', '');
+INSERT INTO xm.a_status_txt (id_object, id_lang, f_short, f_name, f_note) VALUES (3, 3, '', 'Pozulan', '');

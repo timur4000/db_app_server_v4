@@ -1,0 +1,26 @@
+CREATE VIEW xm.v_hr_active_v1 AS
+ SELECT v_person_v1."IdUser",
+    v_person_v1."IdPerson",
+    v_person_v1."IdStatus",
+    v_person_v1."IdUnit",
+    v_person_v1."IdPosition",
+    v_person_v1."IdCategory",
+    v_person_v1."IdGender",
+    v_person_v1."IdCountry",
+    v_person_v1."IdNationality",
+    v_person_v1."IdReg",
+    v_person_v1."IdResp",
+    v_person_v1."HasLogin",
+    v_person_v1."HasRole",
+    v_person_v1."FlagSa",
+    v_person_v1."FlagHr",
+    v_person_v1."UserAge",
+    v_person_v1."DateBirth",
+    v_person_v1."UserCode",
+    v_person_v1."UserRfid",
+    v_person_v1."UserLogin",
+    v_person_v1."UserBarcode",
+    v_person_v1."UserPassport",
+    v_person_v1."UserTag"
+   FROM xm.v_person_v1
+  WHERE ((v_person_v1."IdStatus" <> cn.status_deleted()) AND (v_person_v1."FlagHr" = 1));

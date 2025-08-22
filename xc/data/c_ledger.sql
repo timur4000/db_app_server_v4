@@ -1,0 +1,10 @@
+INSERT INTO xc.c_ledger (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (0, NULL, 106, '0', '0', '');
+INSERT INTO xc.c_ledger (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (1, 0, 107, '01', '1000', '');
+INSERT INTO xc.c_ledger (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (13, 0, 108, '13', '2000', '');
+INSERT INTO xc.c_ledger (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (15, 0, 109, '15', '3000', '');
+INSERT INTO xc.c_ledger (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (16, 0, 110, '16', '4000', '');
+INSERT INTO xc.c_ledger (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (63, 0, 111, '63', '5000', '');
+INSERT INTO xc.c_ledger (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (64, 0, 112, '64', '6000', '');
+INSERT INTO xc.c_ledger (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (69, 0, 113, '65', '7000', '');
+INSERT INTO xc.c_ledger (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (70, 0, 114, '70', '8000', '');
+INSERT INTO xc.c_ledger (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (71, 0, 115, '71', '9000', '');

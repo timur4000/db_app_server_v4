@@ -1,0 +1,6 @@
+INSERT INTO xm.h_event_person_txt (id_row, id_person_event, id_lang, person_sn, person_fn, person_pn, f_login) OVERRIDING SYSTEM VALUE VALUES (1, 2, 1, '', '', '', 'admin');
+INSERT INTO xm.h_event_person_txt (id_row, id_person_event, id_lang, person_sn, person_fn, person_pn, f_login) OVERRIDING SYSTEM VALUE VALUES (2, 2, 2, 'Григорьев', 'Александр', 'Вениаминович', 'admin');
+INSERT INTO xm.h_event_person_txt (id_row, id_person_event, id_lang, person_sn, person_fn, person_pn, f_login) OVERRIDING SYSTEM VALUE VALUES (3, 2, 3, '', '', '', 'admin');
+INSERT INTO xm.h_event_person_txt (id_row, id_person_event, id_lang, person_sn, person_fn, person_pn, f_login) OVERRIDING SYSTEM VALUE VALUES (4, 3, 1, 'Grigoriev', 'Alexander', '', 'admin');
+INSERT INTO xm.h_event_person_txt (id_row, id_person_event, id_lang, person_sn, person_fn, person_pn, f_login) OVERRIDING SYSTEM VALUE VALUES (5, 3, 2, 'Григорьев', 'Александр', 'Вениаминович', 'admin');
+INSERT INTO xm.h_event_person_txt (id_row, id_person_event, id_lang, person_sn, person_fn, person_pn, f_login) OVERRIDING SYSTEM VALUE VALUES (6, 3, 3, 'Grigoryew', 'Aleksandr', 'Weniamin ogly', 'admin');

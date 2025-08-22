@@ -1,0 +1,14 @@
+INSERT INTO xc.c_text (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (0, NULL, 1664, 'unknown', '0', '');
+INSERT INTO xc.c_text (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (1000000, 0, 1665, 'c_contact_info', '1', '');
+INSERT INTO xc.c_text (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (2000000, 0, 1666, 'c_address', '2000000', '');
+INSERT INTO xc.c_text (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (3001000, 0, 1667, 'c_contact_person', '3001000', '');
+INSERT INTO xc.c_text (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (1001000, 1000000, 1668, 'c_site', '1000', '');
+INSERT INTO xc.c_text (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (1002000, 1000000, 1669, 'c_phone', '2000', '');
+INSERT INTO xc.c_text (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (1003000, 1000000, 1670, 'c_messenger', '3000', '');
+INSERT INTO xc.c_text (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (1004000, 1000000, 1671, 'c_email', '4000', '');
+INSERT INTO xc.c_text (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (2001000, 2000000, 1672, '2001000', '2001000', '');
+INSERT INTO xc.c_text (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (2002000, 2000000, 1673, '2002000', '2002000', '');
+INSERT INTO xc.c_text (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (2003000, 2000000, 1674, '2003000', '2003000', '');
+INSERT INTO xc.c_text (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (3001100, 3001000, 1675, 'c_parent', '3001100', '');
+INSERT INTO xc.c_text (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (3001300, 3001000, 1676, 'c_driver', '3001300', '');
+INSERT INTO xc.c_text (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (3001400, 3001000, 1677, 'c_lawyer', '3001400', '');

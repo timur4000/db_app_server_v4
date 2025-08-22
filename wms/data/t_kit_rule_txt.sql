@@ -1,0 +1,15 @@
+INSERT INTO wms.t_kit_rule_txt (id_rule, id_lang, f_name, f_note) VALUES (2, 2, 'Вася правило номер 2', 'wer234 weq t4673567ц уокщшз2о3 ш423ш зщ4о2з3шщо 4шщз23');
+INSERT INTO wms.t_kit_rule_txt (id_rule, id_lang, f_name, f_note) VALUES (3, 2, 'Вася правило номер 3', 'это тестирование');
+INSERT INTO wms.t_kit_rule_txt (id_rule, id_lang, f_name, f_note) VALUES (1, 2, 'Вася правило номер 19', '4673567ц уокщшз2о3 ш423ш зщ4о2з3шщо 4шщз23');
+INSERT INTO wms.t_kit_rule_txt (id_rule, id_lang, f_name, f_note) VALUES (4, 2, 'Правило комплектования мебели для программистов', 'к еу ецк е 234');
+INSERT INTO wms.t_kit_rule_txt (id_rule, id_lang, f_name, f_note) VALUES (4, 1, 'Yes it is a good rule number 4', 'eng 4');
+INSERT INTO wms.t_kit_rule_txt (id_rule, id_lang, f_name, f_note) VALUES (4, 3, 'Duzgunnama 4', 'tuk 4');
+INSERT INTO wms.t_kit_rule_txt (id_rule, id_lang, f_name, f_note) VALUES (3, 1, 'Rule number 3', '123');
+INSERT INTO wms.t_kit_rule_txt (id_rule, id_lang, f_name, f_note) VALUES (3, 3, 'Prawilo 3', '321');
+INSERT INTO wms.t_kit_rule_txt (id_rule, id_lang, f_name, f_note) VALUES (10, 2, 'wq r234 213tewqrtwer', '');
+INSERT INTO wms.t_kit_rule_txt (id_rule, id_lang, f_name, f_note) VALUES (8, 1, 'kyky', '');
+INSERT INTO wms.t_kit_rule_txt (id_rule, id_lang, f_name, f_note) VALUES (8, 3, 'vase', '');
+INSERT INTO wms.t_kit_rule_txt (id_rule, id_lang, f_name, f_note) VALUES (8, 2, 'правило комплектования 2390 4023г цуошзщ2о3 234 54341 yes', '');
+INSERT INTO wms.t_kit_rule_txt (id_rule, id_lang, f_name, f_note) VALUES (13, 2, 'Тестирование языка 12', '');
+INSERT INTO wms.t_kit_rule_txt (id_rule, id_lang, f_name, f_note) VALUES (14, 2, 'Шины автобуса Hyundai', '');
+INSERT INTO wms.t_kit_rule_txt (id_rule, id_lang, f_name, f_note) VALUES (15, 2, 'Правило комплектования щзлцзщк 32хл409239', 'Примечание');

@@ -1,0 +1,3 @@
+INSERT INTO xm.t_registrar (id_object, id_reg, f_code, id_type, id_status) OVERRIDING SYSTEM VALUE VALUES (5, 30172, 'KMR-935-532-636 00', 1, 1);
+INSERT INTO xm.t_registrar (id_object, id_reg, f_code, id_type, id_status) OVERRIDING SYSTEM VALUE VALUES (4, 30171, 'АОР-324988 00', 1, 1);
+INSERT INTO xm.t_registrar (id_object, id_reg, f_code, id_type, id_status) OVERRIDING SYSTEM VALUE VALUES (7, 30174, '4232434 234', 1, 2);

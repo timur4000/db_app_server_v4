@@ -1,0 +1,3 @@
+INSERT INTO xm.k_permissions_wms (id_row, id_status, id_invoker, id_person, id_location, id_permission) OVERRIDING SYSTEM VALUE VALUES (59559, 1, 1, 49, 6100, 113000);
+INSERT INTO xm.k_permissions_wms (id_row, id_status, id_invoker, id_person, id_location, id_permission) OVERRIDING SYSTEM VALUE VALUES (59557, 1, 1, 61, 30, 113000);
+INSERT INTO xm.k_permissions_wms (id_row, id_status, id_invoker, id_person, id_location, id_permission) OVERRIDING SYSTEM VALUE VALUES (59558, 1, 1, 61, 30, 114000);

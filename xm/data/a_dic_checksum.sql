@@ -1,0 +1,3 @@
+INSERT INTO xm.a_dic_checksum (d_update, f_lang, f_checksum) VALUES ('2025-07-23 20:16:41.426803', 'eng', 'eng-1412-1309485148-3c526a4de336ba8c18a0e61a615078960c67076cfbf2ae9d9cd3a5578ccc225e32166c3166b91612b9b6cdb1b0279be355ea561291db7c4bd1fd36227507444c');
+INSERT INTO xm.a_dic_checksum (d_update, f_lang, f_checksum) VALUES ('2025-07-23 20:16:41.426803', 'rus', 'rus-1412-1309485148-e01fe864716d4378f0e040ad3e9f838c0020b4534f98394e9fcdafb1c25b9dd48a3103fbb7580aaf405cb49ec1c601f71d6d41898695b9ceae5f1a46605b5941');
+INSERT INTO xm.a_dic_checksum (d_update, f_lang, f_checksum) VALUES ('2025-07-23 20:16:41.426803', 'tuk', 'tuk-1412-1309485148-ae0cfd6d4e097a9388f130b1aff4f83950ddb7d396e8cff8d7a7a7b7c470b8fcc73ce7de90d1aca2209f9f485a4ac88d4939fc7235b74679bfc1953bce714f13');

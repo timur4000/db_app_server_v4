@@ -1,0 +1,11 @@
+INSERT INTO xc.c_absence (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (0, NULL, 13, 'unknown', '0', '');
+INSERT INTO xc.c_absence (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (1000, 0, 14, '1000', '1000', '');
+INSERT INTO xc.c_absence (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (1100, 0, 15, '1100', '1100', '');
+INSERT INTO xc.c_absence (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (1200, 0, 16, '1200', '1200', '');
+INSERT INTO xc.c_absence (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (2100, 0, 17, '2100', '2100', '');
+INSERT INTO xc.c_absence (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (2200, 0, 18, '2200', '2200', '');
+INSERT INTO xc.c_absence (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (2300, 0, 19, '2300', '2300', '');
+INSERT INTO xc.c_absence (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (3100, 0, 20, '3100', '3100', '');
+INSERT INTO xc.c_absence (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (3200, 0, 21, '3200', '3200', '');
+INSERT INTO xc.c_absence (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (3300, 0, 22, '3300', '3300', '');
+INSERT INTO xc.c_absence (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (3400, 0, 23, '3400', '3400', '');

@@ -1,0 +1,15 @@
+INSERT INTO hr.ws_main (id_work_shift, f_hour, f_minute, f_duration_minutes, f_rank, f_code) OVERRIDING SYSTEM VALUE VALUES (4, 9, 30, 295, 2000, 'instructor-fight-combat');
+INSERT INTO hr.ws_main (id_work_shift, f_hour, f_minute, f_duration_minutes, f_rank, f_code) OVERRIDING SYSTEM VALUE VALUES (3, 4, 45, 320, 3000, 'bagban-1');
+INSERT INTO hr.ws_main (id_work_shift, f_hour, f_minute, f_duration_minutes, f_rank, f_code) OVERRIDING SYSTEM VALUE VALUES (2, 12, 15, 320, 4000, 'bagban-2');
+INSERT INTO hr.ws_main (id_work_shift, f_hour, f_minute, f_duration_minutes, f_rank, f_code) OVERRIDING SYSTEM VALUE VALUES (5, 9, 15, 270, 5010, 'teacher-one-on-one-1');
+INSERT INTO hr.ws_main (id_work_shift, f_hour, f_minute, f_duration_minutes, f_rank, f_code) OVERRIDING SYSTEM VALUE VALUES (9, 19, 30, 360, 6030, 'sec-3');
+INSERT INTO hr.ws_main (id_work_shift, f_hour, f_minute, f_duration_minutes, f_rank, f_code) OVERRIDING SYSTEM VALUE VALUES (10, 1, 30, 360, 6040, 'sec-4');
+INSERT INTO hr.ws_main (id_work_shift, f_hour, f_minute, f_duration_minutes, f_rank, f_code) OVERRIDING SYSTEM VALUE VALUES (6, 14, 45, 270, 5020, 'teacher-one-on-one-2');
+INSERT INTO hr.ws_main (id_work_shift, f_hour, f_minute, f_duration_minutes, f_rank, f_code) OVERRIDING SYSTEM VALUE VALUES (1, 8, 45, 525, 1010, 'warehouse-operator');
+INSERT INTO hr.ws_main (id_work_shift, f_hour, f_minute, f_duration_minutes, f_rank, f_code) OVERRIDING SYSTEM VALUE VALUES (8, 13, 30, 360, 6020, 'sec-2');
+INSERT INTO hr.ws_main (id_work_shift, f_hour, f_minute, f_duration_minutes, f_rank, f_code) OVERRIDING SYSTEM VALUE VALUES (7, 7, 30, 360, 6010, 'sec-1');
+INSERT INTO hr.ws_main (id_work_shift, f_hour, f_minute, f_duration_minutes, f_rank, f_code) OVERRIDING SYSTEM VALUE VALUES (0, 8, 45, 540, 0, 'default');
+INSERT INTO hr.ws_main (id_work_shift, f_hour, f_minute, f_duration_minutes, f_rank, f_code) OVERRIDING SYSTEM VALUE VALUES (12, 11, 0, 282, 6800, 'cp-security');
+INSERT INTO hr.ws_main (id_work_shift, f_hour, f_minute, f_duration_minutes, f_rank, f_code) OVERRIDING SYSTEM VALUE VALUES (14, 10, 15, 300, 6900, 'ОАТ-094-356');
+INSERT INTO hr.ws_main (id_work_shift, f_hour, f_minute, f_duration_minutes, f_rank, f_code) OVERRIDING SYSTEM VALUE VALUES (15, 15, 15, 300, 7100, 'ОКА-904-425');
+INSERT INTO hr.ws_main (id_work_shift, f_hour, f_minute, f_duration_minutes, f_rank, f_code) OVERRIDING SYSTEM VALUE VALUES (13, 5, 52, 297, 6050, 'cashier');

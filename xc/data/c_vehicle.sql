@@ -1,0 +1,14 @@
+INSERT INTO xc.c_vehicle (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (0, NULL, 1698, 'unknown', '0', '');
+INSERT INTO xc.c_vehicle (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (1000000, 0, 1699, '1000000', '10', '');
+INSERT INTO xc.c_vehicle (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (2000000, 0, 1700, '2000000', '20', '');
+INSERT INTO xc.c_vehicle (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (1001000, 1000000, 1701, '1001000', '3000', '');
+INSERT INTO xc.c_vehicle (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (1002000, 1000000, 1702, '1002000', '1000', '');
+INSERT INTO xc.c_vehicle (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (1003000, 1000000, 1703, '1003000', '2000', '');
+INSERT INTO xc.c_vehicle (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (1011000, 1000000, 1704, '1011000', '4000', '');
+INSERT INTO xc.c_vehicle (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (1021000, 1000000, 1705, '1021000', '5000', '');
+INSERT INTO xc.c_vehicle (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (2001000, 2000000, 1706, '2001000', '10', '');
+INSERT INTO xc.c_vehicle (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (2002000, 2000000, 1707, '2002000', '20', '');
+INSERT INTO xc.c_vehicle (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (2003000, 2000000, 1708, '2003000', '30', '');
+INSERT INTO xc.c_vehicle (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (2004000, 2000000, 1709, '2004000', '40', '');
+INSERT INTO xc.c_vehicle (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (2005000, 2000000, 1710, '2005000', '50', '');
+INSERT INTO xc.c_vehicle (id_object, id_parent, id_reg, f_code, f_rank, f_tag) VALUES (2006000, 2000000, 1711, '2006000', '60', '');
